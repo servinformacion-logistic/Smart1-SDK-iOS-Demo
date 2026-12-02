@@ -3,12 +3,12 @@ PODS:
     - GoogleMaps/Maps (= 10.12.0)
   - GoogleMaps/Maps (10.12.0)
   - Runtime (2.2.7)
-  - Smart1SDK (0.0.2):
+  - Smart1SDK (1.1.0):
     - Runtime (~> 2.2.7)
 
 DEPENDENCIES:
   - GoogleMaps
-  - Smart1SDK (~> 0.0.2)
+  - Smart1SDK (~> 1.1.0)
 
 SPEC REPOS:
   https://git.sitimapa.co/smart1/smart1-ios-distribution.git:
@@ -20,8 +20,8 @@ SPEC REPOS:
 SPEC CHECKSUMS:
   GoogleMaps: 52bbc0302f08e6d8bafb818c331b36f75875bc10
   Runtime: b31390b08874d04349c05719e264f9837cc66b7b
-  Smart1SDK: 8d54d1081beaf1ad6c0084f0ad384592eb2e7c99
+  Smart1SDK: 2c54721c0079c8e8c98a3b5e702d70091ea4369d
 
-PODFILE CHECKSUM: 6da17ec09e9d8adc36a5615d6498d9ba463a311a
+PODFILE CHECKSUM: 6418cc26d1d22d43aa29f719d9c3ff4c77d16b17
 
 COCOAPODS: 1.16.2
